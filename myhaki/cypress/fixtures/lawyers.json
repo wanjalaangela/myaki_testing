@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "first_name": "Angela",
+    "last_name": "Wanjala",
+    "verified": true,
+    "criminal_law": true,
+    "constitutional_law": false,
+    "regional_and_international_law": false,
+    "cpd_points_2025": 12,
+    "work_place": "Nairobi Law Firm"
+  },
+  {
+    "id": 2,
+    "first_name": "John",
+    "last_name": "Doe",
+    "verified": false,
+    "criminal_law": false,
+    "constitutional_law": true,
+    "regional_and_international_law": false,
+    "cpd_points_2025": 20,
+    "work_place": "Mombasa Advocates"
+  },
+  {
+    "id": 3,
+    "first_name": "Amina",
+    "last_name": "Mwangi",
+    "verified": true,
+    "criminal_law": false,
+    "constitutional_law": false,
+    "regional_and_international_law": true,
+    "cpd_points_2025": 8,
+    "work_place": ""
+  },
+  {
+    "id": 4,
+    "first_name": "James",
+    "last_name": "Otieno",
+    "verified": false,
+    "criminal_law": false,
+    "constitutional_law": false,
+    "regional_and_international_law": false,
+    "cpd_points_2025": 5,
+    "work_place": "Kisumu Law Chamber"
+  },
+  {
+    "id": 5,
+    "first_name": "Sarah",
+    "last_name": "Kimani",
+    "verified": true,
+    "criminal_law": false,
+    "constitutional_law": false,
+    "regional_and_international_law": false,
+    "cpd_points_2025": 18,
+    "work_place": "Eldoret Legal"
+  },
+  {
+    "id": 6,
+    "first_name": "Peter",
+    "last_name": "Kariuki",
+    "verified": false,
+    "criminal_law": true,
+    "constitutional_law": false,
+    "regional_and_international_law": false,
+    "cpd_points_2025": 9,
+    "work_place": "Nakuru Justice"
+  },
+  {
+    "id": 7,
+    "first_name": "Lucy",
+    "last_name": "Omondi",
+    "verified": true,
+    "criminal_law": false,
+    "constitutional_law": true,
+    "regional_and_international_law": false,
+    "cpd_points_2025": 14,
+    "work_place": "Thika Law"
+  }
+]
